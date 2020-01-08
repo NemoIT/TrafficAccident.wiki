@@ -10,6 +10,8 @@ La realización del mismo se ha llevado a cabo de manera individual por **Marcos
 
 * **src/PRA2_TCD_PEREIROCONDE_MARCOS.Rmd**: Fichero R Markdown con el código que realiza el tratamiento y análisis de los datasets
 
+* **doc/PRA2_TCD_PEREIROCONDE_MARCOS.pdf**: Fichero PDF con el código y las respuestas a la práctica
+
 * **data/2018_accidents_gu_bcn.csv**: Fichero de accidentes usado como entrada (descargado del portal de Open Data del Ayto. de Barcelona)
 * **data/2018_accidents_persones_gu_bcn_.csv**: Fichero de personas accidentadas usado como entrada (descargado del portal de Open Data del Ayto. de Barcelona)
 * **data/2018_accidents_tipus_gu_bcn_.csv**: Fichero de tipología de accidentes usado como entrada (descargado del portal de Open Data del Ayto. de Barcelona)
